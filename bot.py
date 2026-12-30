@@ -12,7 +12,8 @@ from telegram.ext import (
 
 logging.basicConfig(level=logging.INFO)
 
-TOKEN = os.getenv("TELEGRAM_BOT_TOKEN")
+TOKEN = (os.getenv("TELEGRAM_BOT_TOKEN") or "").strip()
+
 
 
 def ema(values, period):
